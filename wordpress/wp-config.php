@@ -26,6 +26,10 @@ define( 'DB_PASSWORD', getenv('WORDPRESS_DB_PASSWORD') );
 define( 'DB_HOST',     getenv('WORDPRESS_DB_HOST') );
 define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
 
+if (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https') {
+    $_SERVER['HTTPS'] = 'on';
+}
+
 define( 'WP_HOME',    'https://team-ku.tech' );
 define( 'WP_SITEURL', 'https://team-ku.tech' );
 
