@@ -20,16 +20,14 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'team-ku-port' );
+define( 'DB_NAME',     getenv('WORDPRESS_DB_NAME') );
+define( 'DB_USER',     getenv('WORDPRESS_DB_USER') );
+define( 'DB_PASSWORD', getenv('WORDPRESS_DB_PASSWORD') );
+define( 'DB_HOST',     getenv('WORDPRESS_DB_HOST') );
+define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
 
-/** Database username */
-define( 'DB_USER', 'team-ku-user' );
-
-/** Database password */
-define( 'DB_PASSWORD', 'Hostinger-opolmho2026' );
-
-/** Database hostname */
-define( 'DB_HOST', 'localhost' );
+define( 'WP_HOME',    'https://team-ku.tech' );
+define( 'WP_SITEURL', 'https://team-ku.tech' );
 
 /** Database charset to use in creating database tables. */
 define( 'DB_CHARSET', 'utf8mb4' );
